@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>Invitación Baby Shower</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!--==========================
+    PÁGINA 1
+    ==========================-->
+
+    <section class="pagina" id="pagina2">
+
+        <div class="contenedorPagina">
+
+            <img
+                src="img/daleplay.jpeg"
+                id="imagenPagina2"
+                alt="Invitación">
+
+            <!-- Reproductor -->
+
+            <div id="reproductor">
+
+                <audio id="audio" src="mp3/Camilo, Evaluna Montaner - Índigo (Official Video).mp3"></audio>
+
+                <div id="controles">
+
+                    <button id="btnAnterior" aria-label="Canción anterior">⏮</button>
+
+                    <button id="btnPlay" aria-label="Reproducir">▶</button>
+
+                    <button id="btnSiguiente" aria-label="Siguiente canción">⏭</button>
+
+                </div>
+
+                <div id="barraMusica">
+
+                    <span id="tiempoActual">00:00</span>
+
+                    <input
+                        type="range"
+                        id="barra"
+                        value="0"
+                        min="0"
+                        max="100">
+
+                    <span id="duracion">00:00</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--==========================
+    PÁGINA 2
+    ==========================-->
+
+    <section class="pagina">
+
+        <div class="contenedorPagina">
+
+            <img src="img/mami papi.jpeg" class="img-fluid w-100" alt="Papá y Mamá">
+
+        </div>
+
+    </section>
+
+    <!--==========================
+    PÁGINA 3
+    ==========================-->
+
+    <section class="pagina" id="paginaContador">
+
+        <div class="contenedorPagina">
+
+            <img src="img/cuentaregre.png" alt="Cuenta regresiva">
+
+            <!--==========================
+            CUENTA REGRESIVA
+            ==========================-->
+
+            <div id="contador">
+
+                <div class="tiempo">
+                    <span id="dias">00</span>
+                    <p>DÍAS</p>
+                </div>
+
+                <div class="dosPuntos">:</div>
+
+                <div class="tiempo">
+                    <span id="horas">00</span>
+                    <p>HORAS</p>
+                </div>
+
+                <div class="dosPuntos">:</div>
+
+                <div class="tiempo">
+                    <span id="minutos">00</span>
+                    <p>MINUTOS</p>
+                </div>
+
+                <div class="dosPuntos">:</div>
+
+                <div class="tiempo">
+                    <span id="segundos">00</span>
+                    <p>SEGUNDOS</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--==========================
+    PÁGINA 4
+    ==========================-->
+
+    <section class="pagina" id="recepcion">
+
+        <div class="contenedorPagina">
+
+            <img src="img/recepcion.jpeg" alt="Recepción">
+
+            <!-- Botón Ubicación -->
+
+            <a
+                id="btnUbicacion"
+                href="https://maps.app.goo.gl/Rgn685qAZ2Z1fxNZA"
+                target="_blank"
+                aria-label="Ver ubicación">
+            </a>
+
+            <!-- Botón WhatsApp -->
+
+            <a
+                id="btnWhatsapp"
+                aria-label="Confirmar asistencia">
+            </a>
+
+        </div>
+
+    </section>
+
+    <!--==========================
+    PÁGINA 5
+    ==========================-->
+
+    <section class="pagina">
+
+        <div class="contenedorPagina">
+
+            <img src="img/no faltes.jpeg" alt="No faltes">
+
+        </div>
+
+    </section>
+
+    <!-- Mariposas -->
+
+    <div id="mariposas"></div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
